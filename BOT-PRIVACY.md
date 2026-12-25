@@ -22,6 +22,17 @@ BOTの返事は、アメリカのAnthropic社のAI「Claude」が書いていま
 
 2026年12月25日にこの形に変えました。それまでに「はい」と答えていた人には、BOTがもう一度確認します。「はい」と答えるまで、AIには何も送らず、前の会話も使いません。答えたあとも、前の会話はみんなが見られるチャンネルでは使いません。
 
+### Minecraftサーバー（lkjmc）の操作を頼むとき
+
+BOTに頼んで、lkjmcにある自分のサーバーを起動したり、友達を招待したりできます。lkjmcは、lkjsxcが運営するMinecraftサーバーです。
+
+- **連携する前**：サーバーの話をすると、連携しているか調べるために、あなたのDiscordのIDをlkjmcに送ります。
+- **連携するとき**：DiscordのIDとユーザー名をlkjmcに送ります。DMで届くコードを、自分でゲームに入力すると連携できます。lkjmcは、連携をやめるまでこの2つを保存します。
+- **AIに送るもの**：連携した人がサーバーの話をしたときだけ、次の内容を送ります。自分が管理するサーバーの名前・バージョン・状態・人数、できる操作、作れるサーバーの数と種類、直前の操作の結果。サーバーにいる人の名前は送りません。
+- **操作するとき**：何をするかをBOTが表示し、あなたが「はい」などと答えたときだけ実行します。lkjmcには、DiscordのIDと操作の記録が、連携をやめたあとも残ります。
+
+連携をやめるには、BOTに頼むか、ゲームで `/lkjmc discord unlink` と入力します。「忘れて」や「同意を取り消す」では、連携は切れません。
+
 「はい」と答える前に書いた最初の質問は、すぐ答えられるように、最長1日だけBOTのメモリに置きます。答えがなければ、送らずに消えます。
 
 ## 消したいとき、やめたいとき
@@ -54,6 +65,7 @@ Claude, an AI run by Anthropic in the United States, writes this bot's replies. 
 - **Sent to the AI:** what you say to the bot in this server (mentions and replies to its messages) and what it remembers of your chats, as described below. Not your name, ID or profile, other people's messages, images or tickets. Anything you type yourself, including names, is sent as written.
 - **Remembered:** your recent exchanges (up to 40, and up to 40 more for each channel that only some people can read) and a short summary of older ones, plus your yes and when you last talked. It is used only to reply to you, stored encrypted on a server run by the society, and deleted after 180 days without talking.
 - **Which chats it uses where:** chats in channels that everyone in the server can read can come up in any channel. Chats in a channel that only some people can read are used only for replies in that channel. The same goes for any channel where the bot can't tell, such as a private thread. This changed on December 25, 2026. If you had said yes before then, the bot asks you again. Until you say yes, it sends nothing and doesn't use your earlier chats. After that, it still doesn't use them in channels that everyone can read.
+- **Your lkjmc servers:** you can ask the bot to start your own servers on lkjmc, a Minecraft server run by lkjsxc, or to invite friends to them. When you talk about servers, the bot sends lkjmc your Discord ID to see whether you are linked. To link, it also sends your Discord username, and you type a code from a private message in the game. lkjmc keeps both until you unlink. Only once you are linked, and only when you talk about servers, the AI gets the names, versions, states and player counts of the servers you run, what you may do and create, and how your last action went. It never gets the names of the players on them. The bot shows each action and runs it only after you agree. lkjmc keeps a record of those actions with your Discord ID, also after you unlink. To unlink, ask the bot or type `/lkjmc discord unlink` in the game. "Forget me" and "withdraw consent" do not unlink you.
 - **Before you say yes:** your first question waits in memory for up to a day so the bot can answer it, then it is dropped unsent.
 - **To delete it:** say "forget me" to the bot in any channel. It deletes your chats from all of them. To stop the sending as well, say "withdraw consent". If the bot is down, use `/ticket new`. Your messages on Discord stay until you delete them there.
 - **At Anthropic:** not used to train AI ([terms](https://www.anthropic.com/legal/commercial-terms)), normally deleted within 30 days, longer for misuse investigations or legal duties ([retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-personal-data)). The United States has no single federal privacy law like Japan's, only laws for particular fields ([survey, October 2021](https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/)).
