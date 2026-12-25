@@ -8,10 +8,10 @@ BOTの返事は、アメリカのAnthropic社のAI「Claude」が書いていま
 
 | | 内容 |
 |---|---|
-| AIに送るもの | 決められたチャンネルで、あなたがBOTに話しかけた文章（メンションと、BOTのメッセージへの返信）と、BOTが覚えているあなたとの会話 |
+| AIに送るもの | このサーバーで、あなたがBOTに話しかけた文章（メンションと、BOTのメッセージへの返信）と、BOTが覚えている、そのチャンネルでのあなたとの会話 |
 | 送らないもの | あなたの名前・ID・プロフィール、ほかの人のメッセージ、画像、チケットの内容。ただし、あなたが文章の中に書いた名前などは、そのまま送られます |
-| BOTが覚えるもの | 最近の会話（最大40往復）、それより前の会話の短いまとめ、「はい」と答えたこと、最後に話した日時 |
-| 使いみち | あなたへの返事だけ。ほかの人への返事には使いません |
+| BOTが覚えるもの | チャンネルごとに、最近の会話（最大40往復）と、それより前の会話の短いまとめ。ほかに、「はい」と答えたこと、最後に話した日時 |
+| 使いみち | あなたへの返事だけ。ほかの人への返事にも、別のチャンネルでの返事にも使いません |
 | 覚えている期間 | 最後に話してから180日まで。そのあと自動で消えます |
 | 保存する場所 | サークルの運営が管理するサーバー。暗号化して保存します。見られるのはサーバーの管理者だけです |
 
@@ -21,7 +21,7 @@ BOTの返事は、アメリカのAnthropic社のAI「Claude」が書いていま
 
 BOTに話しかけるだけです。理由はいりません。
 
-- **「忘れて」**：BOTが覚えている会話をすべて消します。
+- **「忘れて」**：BOTが覚えている会話を、全部のチャンネルの分まとめて消します。
 - **「同意を取り消す」**：会話を消し、AIに送るのもやめます。次に話しかけたときは、もう一度確認します。
 
 BOTが動いていないときや、うまくいかないときは、`/ticket new` で運営に伝えてください。
@@ -44,9 +44,9 @@ AIはまちがえることがあります。大事なことは、返事につい
 
 Claude, an AI run by Anthropic in the United States, writes this bot's replies. The bot asks once, and nothing is sent until you say yes.
 
-- **Sent to the AI:** what you say to the bot in its channel (mentions and replies to its messages) and what it remembers of your chats. Not your name, ID or profile, other people's messages, images or tickets. Anything you type yourself, including names, is sent as written.
-- **Remembered:** your recent exchanges (up to 40), a short summary of older ones, your yes and when you last talked. It is used only to reply to you, stored encrypted on a server run by the society, and deleted after 180 days without talking.
+- **Sent to the AI:** what you say to the bot in this server (mentions and replies to its messages) and what it remembers of your chats in that channel. Not your name, ID or profile, other people's messages, images or tickets. Anything you type yourself, including names, is sent as written.
+- **Remembered:** for each channel, your recent exchanges (up to 40) and a short summary of older ones, plus your yes and when you last talked. It is used only to reply to you in that same channel, stored encrypted on a server run by the society, and deleted after 180 days without talking.
 - **Before you say yes:** your first question waits in memory for up to a day so the bot can answer it, then it is dropped unsent.
-- **To delete it:** say "forget me" to the bot. To stop the sending as well, say "withdraw consent". If the bot is down, use `/ticket new`. Your messages on Discord stay until you delete them there.
+- **To delete it:** say "forget me" to the bot in any channel. It deletes your chats from all of them. To stop the sending as well, say "withdraw consent". If the bot is down, use `/ticket new`. Your messages on Discord stay until you delete them there.
 - **At Anthropic:** not used to train AI ([terms](https://www.anthropic.com/legal/commercial-terms)), normally deleted within 30 days, longer for misuse investigations or legal duties ([retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-personal-data)). The United States has no single federal privacy law like Japan's, only laws for particular fields ([survey, October 2021](https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/)).
 - The AI can be wrong. Check anything important with the linked source or the organizers. If this page changes in an important way, the bot asks again first.
